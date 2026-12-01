@@ -7,5 +7,6 @@ import kotlinx.parcelize.Parcelize
 data class Category(
     val id: Int,
     val name: String,
-    val imageResId: Int
+    val imageResId: Int ,
+    val dureeValidationParjour : Int
 ) : Parcelable
